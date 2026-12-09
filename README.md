@@ -65,7 +65,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for requirements and details.
 
 |  | Name | Description | Discount Code & Terms |
 | -- | ---| ------ | ------ |
-|  🔥 | [Taskade Genesis](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app for CRMs, client portals, invoice trackers, or booking pages. Taskade EVE runs agents and automations in the workspace. | 30% OFF the first invoice on yearly plans with code **CYBER** for new subscribers. Valid until Dec 31, 2026, 11:59 PM Pacific. Redeem at [taskade.com/pricing](https://www.taskade.com/pricing) — type CYBER on the payment page at checkout. Yearly plans qualify; monthly Starter, Pro, and Business do not. Not Enterprise or one-time license. 500 uses. |
+|  🔥 | [Taskade Genesis](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app for CRMs, client portals, invoice trackers, or booking pages. Taskade EVE runs agents and automations in the workspace. | 30% OFF the first year of a yearly plan with code **CYBER** for new subscribers. Valid until Dec 31, 2026, 11:59 PM Pacific. Redeem at [taskade.com/pricing](https://www.taskade.com/pricing): type CYBER on the payment page at checkout. |
 
 [⬆️ Go to Top](#table-of-contents)
 
