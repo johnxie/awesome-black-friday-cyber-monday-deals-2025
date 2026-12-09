@@ -36,13 +36,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for requirements and details.
 - 🔖 **Bookmark** → Quick access during Black Friday week
 - 🐦 **Follow on X** → Real-time updates (coming soon)
 
-**Updated**: December 3, 2026 | **Total Deals**: 8 (Growing daily!)
+**Updated**: December 3, 2026 | **Total Deals**: 9 (Growing daily!)
 
 ---
 
 ## 🎯 Live Deals (Updated Daily)
 
-**Current Count**: 8 verified deals | Last updated: Dec 3, 2026
+**Current Count**: 9 verified deals | Last updated: Dec 3, 2026
 
 ### Categories
 
